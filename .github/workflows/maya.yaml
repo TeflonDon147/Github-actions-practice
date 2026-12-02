@@ -1,6 +1,6 @@
 name: My workflow
-on: # initialize the trigger
-  push: # trigger on push
+on:
+  push:
     branches:
       - main
 jobs:
