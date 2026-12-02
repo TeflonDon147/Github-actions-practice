@@ -16,4 +16,4 @@ jobs:
           ls -a
           pwd
           node -v
-          wget
+          wget --version
