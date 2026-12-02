@@ -1,0 +1,10 @@
+on: # initialize the trigger
+  push: # trigger on push
+    branches:
+      - main
+job:
+  run-shell commands:
+    runs-on: ubuntu-latest
+    steps:
+      - name: echo
+        run: echo "Welcome to my World"
