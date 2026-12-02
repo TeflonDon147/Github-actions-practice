@@ -11,3 +11,9 @@ jobs:
     steps:
       - name: echo
         run: echo "Welcome to my World"
+      - name: multiple commands
+        run: |
+          ls -a
+          pwd
+          node -v
+          wget
