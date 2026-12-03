@@ -11,6 +11,8 @@ jobs:
          run: echo "Running terraform"
        - name: checkout
          uses: actions/checkout@v7
+       - name: install terraform
+         uses: hashicorp/setup-terraform@v4
        - name: init
          run: terraform init
 
