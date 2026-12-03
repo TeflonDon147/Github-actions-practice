@@ -4,8 +4,8 @@ on:
     branches:
       - main
 env:
-    AWS_ACCESS_KEY_ID: ${{ secret.ACCESS_KEY }}
-    AWS_SECRET_ACCESS_KEY: ${{ secret.SECRET_KEY }}
+    AWS_ACCESS_KEY_ID: ${{ secrets.ACCESS_KEY }}
+    AWS_SECRET_ACCESS_KEY: ${{ secrets.SECRET_KEY }}
 jobs:
   terraform:
      runs-on: ubuntu-latest
