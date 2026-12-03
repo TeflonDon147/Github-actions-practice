@@ -5,11 +5,11 @@ on:
       - main
 jobs:
   terraform:
-  steps:
-    - name: echo
-      run: echo "Running terraform"
-    - name: checkout
-    - uses: actions/checkout@v7
-    - name: init
-      run: terraform init
+    steps:
+      - name: echo
+        run: echo "Running terraform"
+      - name: checkout
+      - uses: actions/checkout@v7
+      - name: init
+        run: terraform init
 
