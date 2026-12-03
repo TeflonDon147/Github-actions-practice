@@ -1,2 +1,0 @@
-# Github-actions-practice
-practice
