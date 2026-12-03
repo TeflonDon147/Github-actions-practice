@@ -9,7 +9,7 @@ jobs:
       - name: echo
         run: echo "Running terraform"
       - name: checkout
-      - uses: actions/checkout@v7
+        uses: actions/checkout@v7
       - name: init
         run: terraform init
 
