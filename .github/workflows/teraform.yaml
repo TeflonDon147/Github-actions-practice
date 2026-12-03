@@ -19,5 +19,7 @@ jobs:
          run: terraform validate
        - name: format
          run: terraform fmt -recursive
+       - name: plan
+         run: terraform plan
 
 
