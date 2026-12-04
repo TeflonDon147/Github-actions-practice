@@ -30,5 +30,6 @@ jobs:
          if: success()
        - name: Destroy
          run: terraform destroy -auto-approve
+         if: github.event_name == 'pull-request'
 
 
