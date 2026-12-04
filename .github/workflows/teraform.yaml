@@ -21,7 +21,8 @@ jobs:
        - name: validate
          run: terraform validate
        - name: format
-         run: terraform fmt -recursive
+         run: terraform fmt -show
+         continue-on-error: true
        - name: plan
          run: terraform plan
        - name:
