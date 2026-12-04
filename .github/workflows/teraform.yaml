@@ -25,8 +25,9 @@ jobs:
          continue-on-error: true
        - name: plan
          run: terraform plan
-       - name:
+       - name: apply
          run: terraform apply -auto-approve
+         if: success()
        - name: Destroy
          run: terraform destroy -auto-approve
 
