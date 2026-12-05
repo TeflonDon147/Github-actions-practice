@@ -37,8 +37,8 @@ jobs:
        - name: apply
          run: terraform apply -auto-approve
          if: success()
-       - name: Destroy
-         run: terraform destroy -auto-approve
+       #- name: Destroy
+         #run: terraform destroy -auto-approve
          #if: github.event_name == 'pull-request' && github.ref == 'refs/heads/main'
 
 
